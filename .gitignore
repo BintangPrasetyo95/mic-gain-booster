@@ -1,0 +1,12 @@
+# Compiled binaries & PyInstaller artifacts
+*.exe
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
